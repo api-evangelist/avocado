@@ -66,21 +66,80 @@
 
 Avocado POS provides a modern point‑of‑sale platform for restaurants, cafés, and food trucks, combining in‑store payments, online ordering, kitchen displays, loyalty programs, and detailed reporting into a single cloud‑based solution. The service aims to streamline operations, improve customer experience, and give owners real‑time insights into sales and inventory.
 
-**Areas:** Point of Sale · Restaurants · Food Trucks · Payments · Loyalty
+**Areas:** Point-of-Sale · Restaurant · Food Trucks · Payments · Loyalty
 
 ## Avocado POS on APIs.io
 
 Everything profiled for Avocado POS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/avocado/](https://apis.io/providers/avocado/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Avocado POS Domain Security](https://apis.io/security/avocado/avocado-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://avocadopos.com)
+- [Support](https://avocadopos.com/support)
+- [Blog](https://avocadopos.com/blog)
+- [Privacy policy](https://avocadopos.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/avocado/](https://apis.io/providers/avocado/).
+**Kin Score 2.3** — minimal · rubric 0.35.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 51.8 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 0.0** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/avocado/](https://apis.io/providers/avocado/).
 
 ## How this profile is made
 
